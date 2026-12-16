@@ -1,0 +1,8 @@
+{
+  "client_id": "https://2000silpeed.github.io/toonflow-cimd/client.json",
+  "client_name": "Toonflow (local desktop)",
+  "redirect_uris": ["http://127.0.0.1:3000/api/mcp/oauth/callback"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none"
+}
